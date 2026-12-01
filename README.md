@@ -4,7 +4,7 @@ Estudiante de **UTEC** (Lima, Perú) y fundador de **PredIA**. Me gusta construi
 
 ### 🏆 Logros
 
-- **Premio Edwin Catmull**: mejor proyecto del curso de Computación Gráfica con *Kiwicha*, entre unos 6 equipos.
+- **Premio Edwin Catmull**: mejor proyecto del curso de Computación Gráfica con *Kiwicha* (TIM Remastered), entre unos 6 equipos.
 - **1.er lugar en la competencia de Deep Learning** del curso, con agentes cooperativos en Overcooked-AI.
 - **Acelerador de aprendizaje** diseñado y entregado para una empresa del sector BPO.
 
@@ -12,7 +12,7 @@ Estudiante de **UTEC** (Lima, Perú) y fundador de **PredIA**. Me gusta construi
 
 | Proyecto | Qué es | Stack |
 |----------|--------|-------|
-| [TIM Remastered](https://github.com/the-incredible-machine-remastered/Testing-development) | Remake de *The Incredible Machine* con motor de física 2D propio (RK4, colisiones por impulsos) | C++ · Raylib |
+| [Kiwicha · TIM Remastered](https://github.com/the-incredible-machine-remastered/Testing-development) | 🏆 Premio Edwin Catmull. Remake de *The Incredible Machine* con motor de física 2D propio (RK4, colisiones por impulsos) | C++ · Raylib |
 | [Agentes en Overcooked-AI](https://github.com/Fedyboq/proyectofinal-deep-learning) | Agentes cooperativos multiagente · 1.er lugar en la competencia | Python |
 | [Compilador x86-64](https://github.com/Fedyboq/proyecto-compi) | Scanner, parser, type checker, generación de código y optimización peephole | C++ · x86-64 |
 | [Justicia Cercana](https://github.com/Fedyboq/IHC) | Prototipo offline-first para jueces de paz en comunidades rurales del Perú | React · TypeScript |
